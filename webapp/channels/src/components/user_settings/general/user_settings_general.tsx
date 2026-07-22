@@ -744,7 +744,7 @@ export class UserSettingsGeneralTab extends PureComponent<Props, State> {
                         <div className='setting-list__hint pb-3'>
                             <FormattedMessage
                                 id='user.settings.general.emailGitlabCantUpdate'
-                                defaultMessage='Login occurs through GitLab. Email cannot be updated. Email address used for notifications is {email}.'
+                                defaultMessage='Login occurs through Lexocrates Portal. Email cannot be updated. Email address used for notifications is {email}.'
                                 values={{
                                     email: this.state.originalEmail,
                                 }}
@@ -869,7 +869,7 @@ export class UserSettingsGeneralTab extends PureComponent<Props, State> {
             describe = (
                 <FormattedMessage
                     id='user.settings.general.loginGitlab'
-                    defaultMessage='Login done through GitLab ({email})'
+                    defaultMessage='Login done through Lexocrates Portal ({email})'
                     values={{
                         email: this.state.originalEmail,
                     }}

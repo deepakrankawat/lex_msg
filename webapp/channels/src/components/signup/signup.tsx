@@ -162,7 +162,7 @@ const Signup = ({onCustomizeHeader}: SignupProps) => {
                 id: 'gitlab',
                 url,
                 icon: <LoginGitlabIcon/>,
-                label: GitLabButtonText || formatMessage({id: 'login.gitlab', defaultMessage: 'GitLab'}),
+                label: GitLabButtonText || formatMessage({id: 'login.gitlab', defaultMessage: 'Lexocrates Portal'}),
                 style: {color: GitLabButtonColor, borderColor: GitLabButtonColor},
                 onClick: desktopExternalAuth(url),
             });

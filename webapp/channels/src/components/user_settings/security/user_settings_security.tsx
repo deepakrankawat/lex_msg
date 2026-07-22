@@ -376,7 +376,7 @@ export class SecurityTab extends React.PureComponent<Props, State> {
                 const authServiceMessages: Record<string, string> = {
                     [Constants.GITLAB_SERVICE]: this.props.intl.formatMessage({
                         id: 'user.settings.security.passwordGitlabCantUpdate',
-                        defaultMessage: 'Login occurs through GitLab. Password cannot be updated.',
+                        defaultMessage: 'Login occurs through Lexocrates Portal. Password cannot be updated.',
                     }),
                     [Constants.LDAP_SERVICE]: this.props.intl.formatMessage({
                         id: 'user.settings.security.passwordLdapCantUpdate',
@@ -466,7 +466,7 @@ export class SecurityTab extends React.PureComponent<Props, State> {
             describe = (
                 <FormattedMessage
                     id='user.settings.security.loginGitlab'
-                    defaultMessage='Login done through GitLab'
+                    defaultMessage='Login done through Lexocrates Portal'
                 />
             );
         } else if (this.props.user.auth_service === Constants.LDAP_SERVICE) {
@@ -557,7 +557,7 @@ export class SecurityTab extends React.PureComponent<Props, State> {
                             >
                                 <FormattedMessage
                                     id='user.settings.security.switchGitlab'
-                                    defaultMessage='Switch to Using GitLab SSO'
+                                    defaultMessage='Switch to Using Lexocrates Portal SSO'
                                 />
                             </Link>
                             <br/>
@@ -775,7 +775,7 @@ export class SecurityTab extends React.PureComponent<Props, State> {
             describe = (
                 <FormattedMessage
                     id='user.settings.security.gitlab'
-                    defaultMessage='GitLab'
+                    defaultMessage='Lexocrates Portal'
                 />
             );
         } else if (this.props.user.auth_service === Constants.GOOGLE_SERVICE) {
